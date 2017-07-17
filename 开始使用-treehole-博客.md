@@ -50,7 +50,7 @@ PS: 这里安装的是 1.8.0_111 版本的java。
 
 执行以下命令运行程序
 
-> java -jar -treehole-0.0.1-SNAPSHOT.jar
+> java -jar treehole-jekyll-0.0.1-SNAPSHOT
 
 当我们看到如下日志信息的时候就说明程序已经启动起来了。
  
