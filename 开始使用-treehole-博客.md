@@ -42,9 +42,7 @@ PS: 这里安装的是 1.8.0_111 版本的java。
 
 |安装包|更新时间|更新内容|
 |:-|:-|:-|
-|[treehole-0.0.1-SNAPSHOT-jdk7.zip](http://orgr5bpmh.bkt.clouddn.com/treehole-0.0.1-SNAPSHOT-20170619.zip)|2017年6月19日|修改了数据库时间不准确的问题|
-
-**注: 根据安装 JDK 版本选择安装包**
+|[treehole-jekyll-0.0.1-SNAPSHOT.zip](http://orgr5bpmh.bkt.clouddn.com//jekyll/1/treehole-jekyll-0.0.1-SNAPSHOT.zip)|2017年7月17日|整合了第一个发行版本|
 
 ## 安装博客系统
 
